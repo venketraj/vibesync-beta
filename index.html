@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VibeSync (Beta): your music, sorted by mood</title>
+  <meta name="description" content="VibeSync is an offline music player for the songs already on your Android phone. It sorts them by mood, builds mixes for the moment and turns your week into shareable Recap cards. Now in beta.">
+  <meta property="og:title" content="VibeSync (Beta): your music, sorted by mood">
+  <meta property="og:description" content="An offline, private music player that sorts your own songs by mood. Try the Android beta.">
+  <meta property="og:image" content="media/recap.jpg">
+  <meta name="theme-color" content="#0e0b16">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e0b16'/%3E%3Cpath d='M7 18v-4M12 22V10M17 25V7M22 20v-8M27 17v-2' stroke='%23c4b5fd' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="VibeSync home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 18v-4M12 22V10M17 25V7M22 20v-8M27 17v-2"/></svg>
+      VibeSync <span class="badge">Beta</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#tour">Tour</a>
+      <a href="#walkthrough">Walkthrough</a>
+      <a href="#beta">Get the beta</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Ever opened your music app and had no idea what to play?</p>
+        <h1>Your music already has a mood.<br><span class="grad">VibeSync finds it.</span></h1>
+        <p class="lede">A music player for the songs already on your phone. It sorts every track by mood, builds the right mix with one tap, and turns your week into cards worth sharing. Offline. Private. No account.</p>
+        <div class="cta">
+          <a class="btn primary" href="#beta">Get the Android beta</a>
+          <a class="btn ghost" href="#tour">See it in action ↓</a>
+        </div>
+        <ul class="facts">
+          <li><b>10</b> moods</li>
+          <li><b>0</b> sign-ups</li>
+          <li><b>100%</b> on your phone</li>
+        </ul>
+      </div>
+      <div class="hero-stage" aria-hidden="true">
+        <span class="chip float c1" style="--m:#facc15">Happy</span>
+        <span class="chip float c2" style="--m:#34d399">Calm</span>
+        <span class="chip float c3" style="--m:#fb923c">Energetic</span>
+        <span class="chip float c4" style="--m:#38bdf8">Focus</span>
+        <span class="chip float c5" style="--m:#e879f9">Intense</span>
+        <div class="phone tilt" id="heroPhone">
+          <div class="screen">
+            <video src="media/home.mp4" poster="media/home.jpg" muted loop playsinline autoplay preload="auto"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRIP -->
+    <section class="strip" aria-label="Highlights">
+      <div><h3>Sorted for you</h3><p>Every song gets one of ten moods, from Happy and Calm to Party and Intense.</p></div>
+      <div><h3>One-tap mixes</h3><p>"I'm Blank" picks a mix for right now. No playlists to build.</p></div>
+      <div><h3>Weekly Recap</h3><p>Your listening as weather, a persona, a scorecard and a report card.</p></div>
+      <div><h3>Private by design</h3><p>Works offline. Your library never leaves your phone.</p></div>
+    </section>
+
+    <!-- SCROLLY TOUR -->
+    <section class="tour" id="tour" aria-labelledby="tourTitle">
+      <div class="section-head">
+        <p class="eyebrow">The tour</p>
+        <h2 id="tourTitle">Scroll through the app</h2>
+        <p>Everything below is a real screen recording of the beta, shown with made-up demo songs.</p>
+      </div>
+
+      <div class="scrolly">
+        <div class="sticky" aria-hidden="true">
+          <div class="phone" id="tourPhone">
+            <div class="screen">
+              <video class="layer on" muted loop playsinline preload="auto" poster="media/setup.jpg" src="media/setup.mp4"></video>
+              <video class="layer" muted loop playsinline preload="none"></video>
+            </div>
+          </div>
+          <ol class="dots" id="tourDots"></ol>
+        </div>
+
+        <div class="steps">
+          <article class="step" data-clip="setup">
+            <span class="num">01</span>
+            <h3>Set up in under a minute</h3>
+            <p>No account, no sign-up. Allow music access, pick the folder your songs live in, so voice notes and ringtones stay out, and take a 20-second tour. While you look around, VibeSync quietly gives every song a mood.</p>
+            <div class="inline-phone"></div>
+          </article>
+          <article class="step" data-clip="home">
+            <span class="num">02</span>
+            <h3>Home: one tap to the right mix</h3>
+            <p>See your listening time, your top songs and all ten moods at a glance. Can't decide? <b>I'm Blank</b> builds a mix that fits right now. <b>Cool-down</b> eases you from energetic to calm. <b>Vibe-Match</b> keeps the feeling of the song you're hearing.</p>
+            <div class="inline-phone"></div>
+          </article>
+          <article class="step" data-clip="player">
+            <span class="num">03</span>
+            <h3>A player that stays out of the way</h3>
+            <p>Tap the mini player for the full view. Shuffle, repeat, like, and a sleep timer for falling asleep to music. Reorder what's up next right in the queue. Music keeps playing when you leave the app.</p>
+            <div class="inline-phone"></div>
+          </article>
+          <article class="step" data-clip="library">
+            <span class="num">04</span>
+            <h3>Your library, by mood</h3>
+            <p>Filter by any mood, or search by song, artist or even mood. Think a song got the wrong mood? Tap the menu, pick the right one, done. Your choice always wins.</p>
+            <div class="inline-phone"></div>
+          </article>
+          <article class="step" data-clip="recap">
+            <span class="num">05</span>
+            <h3>Vibe Recap: your week, as cards</h3>
+            <p>Your Vibe Weather, your listener persona, a cricket-style scorecard and a slightly cheeky report card. Share any of them as an image to WhatsApp or Instagram in one tap.</p>
+            <div class="inline-phone"></div>
+          </article>
+          <article class="step" data-clip="settings">
+            <span class="num">06</span>
+            <h3>You're in control</h3>
+            <p>Stay fully offline. Choose whether new songs are sorted right away or overnight while you charge. If something breaks, send a small diagnostics log. It never includes song names or files.</p>
+            <div class="inline-phone"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOODS -->
+    <section class="moods" aria-labelledby="moodsTitle">
+      <div class="section-head">
+        <p class="eyebrow">Ten moods</p>
+        <h2 id="moodsTitle">Every song finds its place</h2>
+      </div>
+      <ul class="mood-cloud">
+        <li style="--m:#facc15">Happy</li><li style="--m:#60a5fa">Sad</li><li style="--m:#34d399">Calm</li>
+        <li style="--m:#fb923c">Energetic</li><li style="--m:#f472b6">Romantic</li><li style="--m:#38bdf8">Focus</li>
+        <li style="--m:#a78bfa">Party</li><li style="--m:#f87171">Workout</li><li style="--m:#f59e0b">Nostalgic</li>
+        <li style="--m:#e879f9">Intense</li>
+      </ul>
+    </section>
+
+    <!-- WALKTHROUGH -->
+    <section class="walk" id="walkthrough" aria-labelledby="walkTitle">
+      <div class="section-head">
+        <p class="eyebrow">Full walkthrough</p>
+        <h2 id="walkTitle">Want the whole story? Watch it end to end.</h2>
+        <p>A 3-minute recording of the complete app. Tap a chapter to jump there and read what's happening on screen.</p>
+      </div>
+      <div class="walk-grid">
+        <div class="phone big">
+          <div class="screen">
+            <video id="walkVideo" src="media/walkthrough.mp4" poster="media/walkthrough.jpg" controls muted playsinline preload="metadata" aria-label="Full walkthrough of the VibeSync app, no sound"></video>
+          </div>
+        </div>
+        <ol class="chapters" id="chapters">
+          <li data-t="0"><button><time>0:00</time><span><b>Welcome</b>VibeSync, your music sorted by mood.</span></button></li>
+          <li data-t="4"><button><time>0:04</time><span><b>First start</b>Two intro screens, music access, choosing your music folder, and the quick app tour. No account at any point.</span></button></li>
+          <li data-t="41.4"><button><time>0:41</time><span><b>Home</b>Listening stats, top songs and the ten mood mixes. Then I'm Blank, Cool-down and Vibe-Match each start a mix with one tap.</span></button></li>
+          <li data-t="74.9"><button><time>1:15</time><span><b>Player</b>The full player, the sleep timer, and the queue with up/down reordering.</span></button></li>
+          <li data-t="99.3"><button><time>1:39</time><span><b>Library</b>Filtering by mood, searching "focus", and fixing a song that was marked Happy to Focus.</span></button></li>
+          <li data-t="131.5"><button><time>2:11</time><span><b>Vibe Recap</b>Weather, Persona, the VibeSync XI scorecard and the Report Card, then sharing one as an image.</span></button></li>
+          <li data-t="168.3"><button><time>2:48</time><span><b>Settings</b>Strict offline mode, sorting new songs overnight, and Send Diagnostics, which shares a log without song names.</span></button></li>
+          <li data-t="185.5"><button><time>3:05</time><span><b>Try the beta</b>Download below and tell us what you think.</span></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BETA -->
+    <section class="beta" id="beta" aria-labelledby="betaTitle">
+      <div class="beta-card">
+        <p class="eyebrow">Public beta</p>
+        <h2 id="betaTitle">Try VibeSync on your Android phone</h2>
+        <p>Free during the beta, with every feature unlocked. You'll need Android <span data-cfg="minAndroid">8.0</span> or newer and some music files on your phone (streaming apps aren't supported).</p>
+        <a class="btn primary big" id="apkBtn" href="#beta">Download the beta APK</a>
+        <p class="meta">Version <span data-cfg="version">1.0.0-beta.1</span><span id="apkSize"></span></p>
+        <details>
+          <summary>How to install (about 1 minute)</summary>
+          <ol>
+            <li>Tap <b>Download the beta APK</b> on your phone.</li>
+            <li>Open the downloaded file. If Android asks, allow your browser to <b>install unknown apps</b>.</li>
+            <li>Tap <b>Install</b>, then open VibeSync and pick your music folder.</li>
+          </ol>
+          <p class="note">Beta software: things may break. If the app crashes, open Settings and tap <b>Send Diagnostics</b>. New versions are posted here, so check back for updates.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section class="feedback" id="feedback" aria-labelledby="fbTitle">
+      <div class="section-head">
+        <p class="eyebrow">Feedback</p>
+        <h2 id="fbTitle">Tell us what you think</h2>
+        <p>A 2-minute form: what you liked, which moods felt wrong, anything confusing. No sign-in, and we don't collect your email.</p>
+      </div>
+      <a class="btn primary big" id="feedbackBtn" href="#feedback" target="_blank" rel="noopener">Open the feedback form</a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">Questions</h2>
+      <details><summary>Does VibeSync upload my music or listening history?</summary><p>No. Your songs, moods and history stay on your phone, and the library index is encrypted. Strict Offline Mode is on by default.</p></details>
+      <details><summary>Does it work with Spotify or YouTube Music?</summary><p>No. VibeSync plays music files stored on your phone (MP3, M4A, FLAC, OGG and others).</p></details>
+      <details><summary>What if a song gets the wrong mood?</summary><p>Tap the menu next to it in Library and pick the right mood. Your choice always wins. Telling us about it in the feedback form helps too.</p></details>
+      <details><summary>Is it free?</summary><p>Everything is free and unlocked during the beta.</p></details>
+      <details><summary>iPhone?</summary><p>Not right now. VibeSync is Android only.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p><b>VibeSync</b> <span class="badge">Beta</span>. Your music, sorted by mood.</p>
+    <p class="small">The demo recordings use made-up songs and artists created for this page. © 2026 VibeSync.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
