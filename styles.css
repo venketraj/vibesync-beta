@@ -165,8 +165,15 @@ footer .small { font-size: .85rem; }
 }
 @media (max-width: 520px) { .strip { grid-template-columns: 1fr; } .c1, .c3 { left: 0; } }
 
+/* Brand: slogan + one-time logo bounce on load (matches the app's opening animation) */
+.slogan { font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 700; margin-bottom: .6em; background: linear-gradient(90deg, #a78bfa, #34d399, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; animation: rise .7s .35s both ease-out; }
+.brand svg path { transform-box: fill-box; transform-origin: bottom; animation: bar .8s both cubic-bezier(.3,1.6,.5,1); }
+@keyframes bar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .slogan, .brand svg path { animation: none; }
   .float { animation: none; }
   .tilt { transform: none; }
   .layer, .step { transition: none; }
