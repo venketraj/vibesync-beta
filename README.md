@@ -19,7 +19,7 @@ Then set `apkUrl` in `config.js` to
 (this link always points to the newest release when the file name stays the same).
 
 ## Add the feedback form
-Run `create_feedback_form.gs` (in the app repo under `docs/feedback/`), copy the **PREFILL** link it prints, and paste it into `feedbackUrl` in `config.js`. The page replaces `APP_VERSION` with `web <version>`.
+Run `createFeedbackForm` in `log_collector.gs` (app repo, `docs/feedback/`), copy the **PREFILL** link it prints, and paste it into `feedbackUrl` in `config.js`. The page replaces `APP_VERSION` with `web <version>` and blanks `INSTALL_ID`; answers land in the Feedback tab of the tester sheet.
 
 ## Files
 - `index.html`, `styles.css`, `app.js`: the page

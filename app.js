@@ -20,7 +20,7 @@
   }
   const fbBtn = document.getElementById("feedbackBtn");
   if (cfg.feedbackUrl) {
-    fbBtn.href = cfg.feedbackUrl.replace("APP_VERSION", encodeURIComponent(`web ${cfg.version || ""}`.trim()));
+    fbBtn.href = cfg.feedbackUrl.replace("APP_VERSION", encodeURIComponent(`web ${cfg.version || ""}`.trim())).replace("INSTALL_ID", ""); // site visitors have no install ID
   } else {
     fbBtn.classList.add("disabled");
     fbBtn.textContent = "Feedback form coming soon";
