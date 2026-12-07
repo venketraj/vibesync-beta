@@ -1,6 +1,6 @@
 // Edit these when the links exist. Empty = the button shows "Coming soon".
 window.VIBESYNC = {
-  version: "1.0.0-beta.2",
+  version: "1.0.0-beta.3",
   minAndroid: "8.0",
   // GitHub Release asset, e.g. https://github.com/<you>/vibesync-beta/releases/latest/download/VibeSync-beta.apk
   apkUrl: "https://github.com/venketraj/vibesync-beta/releases/latest/download/VibeSync-beta.apk",
