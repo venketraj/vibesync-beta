@@ -178,3 +178,28 @@ footer .small { font-size: .85rem; }
   .tilt { transform: none; }
   .layer, .step { transition: none; }
 }
+
+/* LIGHT THEME (toggle in the nav; first visit follows the system setting) */
+[data-theme="light"] {
+  --bg: #f7f5fc; --bg2: #efebf8; --card: #ffffff; --line: #e1dbf0;
+  --text: #1b1530; --muted: #5d5675; --accent: #6d28d9; --accent2: #7c3aed;
+  color-scheme: light;
+}
+[data-theme="light"] .nav { background: rgba(247, 245, 252, .85); border-bottom-color: rgba(27, 21, 48, .08); }
+[data-theme="light"] .grad { background-image: linear-gradient(90deg, #7c3aed, #c026d3 50%, #d97706); }
+[data-theme="light"] .slogan { background-image: linear-gradient(90deg, #7c3aed, #059669, #0284c7); }
+[data-theme="light"] .btn.primary { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff; box-shadow: 0 8px 30px rgba(109, 40, 217, .25); }
+[data-theme="light"] .chip { background: color-mix(in srgb, var(--m) 16%, #fff); color: color-mix(in srgb, var(--m) 55%, #000); box-shadow: 0 10px 30px rgba(60, 40, 120, .12); }
+[data-theme="light"] .hero-stage::before { background: radial-gradient(circle, rgba(139, 92, 246, .18), transparent 65%); }
+[data-theme="light"] .beta-card { background: radial-gradient(120% 120% at 50% 0%, #ede7ff, var(--card)); }
+[data-theme="light"] .chapters button:hover { border-color: #c9bff0; }
+[data-theme="light"] .chapters li.on button { background: #efe9ff; }
+[data-theme="light"] details { background: rgba(255, 255, 255, .7); }
+[data-theme="light"] .phone { box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 30px 70px rgba(40, 20, 90, .25); }
+
+.theme-toggle { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; padding: 0; }
+.theme-toggle:hover { border-color: var(--accent); }
+.theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .sun, [data-theme="light"] .theme-toggle .moon { display: none; }
+[data-theme="light"] .theme-toggle .sun { display: block; }
+.nav-right { display: flex; align-items: center; gap: clamp(10px, 2.4vw, 28px); }

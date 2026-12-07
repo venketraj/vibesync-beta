@@ -131,3 +131,17 @@
     chapters.forEach((li, i) => li.classList.toggle("on", i === idx));
   });
 })();
+
+// ---- Theme switch (choice is remembered on this browser only) ----------------
+(() => {
+  const btn = document.getElementById("themeToggle");
+  if (!btn) return;
+  const label = () => { btn.setAttribute("aria-label", document.documentElement.dataset.theme === "light" ? "Switch to dark theme" : "Switch to light theme"); };
+  label();
+  btn.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    label();
+  });
+})();
